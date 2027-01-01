@@ -1,19 +1,19 @@
 {
-    "version": "0.7.1",
+    "version": "0.8.0",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/raucheacho/konet/releases/download/v0.7.1/konet_0.7.1_windows_amd64.zip",
+            "url": "https://github.com/raucheacho/konet/releases/download/v0.8.0/konet_0.8.0_windows_amd64.zip",
             "bin": [
                 "konet.exe"
             ],
-            "hash": "073517b69aa6afb4bf396023ba72cec04e722a814df4ff25ec9a63c14d397b81"
+            "hash": "7329497b2d411d79276d85735c4da4a27c170a40511df4d49987ae9f52c9c2db"
         },
         "arm64": {
-            "url": "https://github.com/raucheacho/konet/releases/download/v0.7.1/konet_0.7.1_windows_arm64.zip",
+            "url": "https://github.com/raucheacho/konet/releases/download/v0.8.0/konet_0.8.0_windows_arm64.zip",
             "bin": [
                 "konet.exe"
             ],
-            "hash": "bb9f9884d332d1bcff961f97b15687b822385818472bfbd6b171b5b87428dcaa"
+            "hash": "6ef2fcf77486505f46fbdfc534c3b2dbb9d7578b2801b5e3399400c2d857dd7d"
         }
     },
     "homepage": "https://github.com/raucheacho/konet",
